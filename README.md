@@ -83,6 +83,7 @@ Coverage and available filters change as reports are published. See the live sit
 | [G2](https://www.g2.com/) | Read real user reviews to find gaps in existing solutions | Competitor analysis |
 | [Capterra](https://www.capterra.com/) | B2B software review platform, browse by category to gauge demand | Competitor analysis |
 | [Upwork](https://www.upwork.com/) / [Freelancer](https://www.freelancer.com/) | Browse tasks people are *actually paying for right now* — first-hand demand | First-hand research |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents, useful for sales and go-to-market workflows. | - |
 
 ### Keyword & SEO Tools
 
