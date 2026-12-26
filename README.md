@@ -180,6 +180,7 @@ Coverage and available filters change as reports are published. See the live sit
 | [BetaList](https://betalist.com/) ⭐⭐ | Medium | Pre-launch before Product Hunt |
 | [Hunt Killer](https://huntkiller.com/) | — | Pre-PH warm-up tool |
 | [Launching Next](https://launchingnext.com/) | — | New product directory |
+| [CodeTrendy](https://codetrendy.com/) | — | Directory of new startups and dev tools; permanent listing page (free with a homepage badge and 30+ day wait, or paid) |
 
 ### Regional Platforms
 

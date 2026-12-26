@@ -180,6 +180,7 @@
 | [BetaList](https://betalist.com/) ⭐⭐ | 中 | Product Hunt 前的预发布 |
 | [Hunt Killer](https://huntkiller.com/) | — | PH 发布前预热工具 |
 | [Launching Next](https://launchingnext.com/) | — | 新产品目录 |
+| [CodeTrendy](https://codetrendy.com/) | — | 新创业项目与开发工具目录，提供长期产品页（免费：需首页徽章并等待 30 天以上；也可付费） |
 
 ### 国内平台
 
