@@ -180,6 +180,7 @@ Coverage and available filters change as reports are published. See the live sit
 | [BetaList](https://betalist.com/) ⭐⭐ | Medium | Pre-launch before Product Hunt |
 | [Hunt Killer](https://huntkiller.com/) | — | Pre-PH warm-up tool |
 | [Launching Next](https://launchingnext.com/) | — | New product directory |
+| [Hecton](https://hecton.pro) | — | Monthly product index for founders; choose your listing period, with automatic SEO, AEO and GEO foundations |
 
 ### Regional Platforms
 
