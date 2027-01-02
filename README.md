@@ -180,6 +180,7 @@ Coverage and available filters change as reports are published. See the live sit
 | [BetaList](https://betalist.com/) ⭐⭐ | Medium | Pre-launch before Product Hunt |
 | [Hunt Killer](https://huntkiller.com/) | — | Pre-PH warm-up tool |
 | [Launching Next](https://launchingnext.com/) | — | New product directory |
+| [LaunchMori](https://launchmori.com) | — | Free daily launch directory with community votes, Coming Soon followers and llms.txt/API/MCP for AI tools. Optional Publish now $14; Spotlight $49/7 days and Featured $129/30 days for published listings. |
 
 ### Regional Platforms
 
